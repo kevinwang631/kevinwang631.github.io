@@ -45,18 +45,18 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/asimov_press_issue_02/";
-            },},{id: "books-four-reincarnations-poems",
-          title: 'Four Reincarnations: Poems',
+            },},{id: "books-four-reincarnations",
+          title: 'Four Reincarnations',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/four_reincarnations/";
-            },},{id: "books-genentech-the-beginnings-of-biotech",
-          title: 'Genentech: The Beginnings of Biotech',
+            },},{id: "books-genentech",
+          title: 'Genentech',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/genentech/";
-            },},{id: "books-mathematica-a-secret-world-of-intuition-and-curiosity",
-          title: 'Mathematica: A Secret World of Intuition and Curiosity',
+            },},{id: "books-mathematica",
+          title: 'Mathematica',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/mathematica/";
@@ -65,23 +65,23 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/six_math_essentials/";
-            },},{id: "books-solving-mathematical-problems-a-personal-perspective",
-          title: 'Solving Mathematical Problems: A Personal Perspective',
+            },},{id: "books-solving-mathematical-problems",
+          title: 'Solving Mathematical Problems',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/solving_mathematical_problems/";
-            },},{id: "books-the-art-of-doing-science-and-engineering-learning-to-learn",
-          title: 'The Art of Doing Science and Engineering: Learning to Learn',
+            },},{id: "books-the-art-of-doing-science-and-engineering",
+          title: 'The Art of Doing Science and Engineering',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_art_of_doing_science_and_engineering/";
-            },},{id: "books-the-drunkard-39-s-walk-how-randomness-rules-our-lives",
-          title: 'The Drunkard&amp;#39;s Walk: How Randomness Rules Our Lives',
+            },},{id: "books-the-drunkard-39-s-walk",
+          title: 'The Drunkard&amp;#39;s Walk',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_drunkards_walk/";
-            },},{id: "books-the-man-who-knew-infinity-a-life-of-the-genius-ramanujan",
-          title: 'The Man Who Knew Infinity: A Life of the Genius Ramanujan',
+            },},{id: "books-the-man-who-knew-infinity",
+          title: 'The Man Who Knew Infinity',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_man_who_knew_infinity/";
@@ -105,8 +105,8 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_visual_display_of_quantitative_information/";
-            },},{id: "books-under-a-white-sky-the-nature-of-the-future",
-          title: 'Under a White Sky: The Nature of the Future',
+            },},{id: "books-under-a-white-sky",
+          title: 'Under a White Sky',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/under_a_white_sky/";
