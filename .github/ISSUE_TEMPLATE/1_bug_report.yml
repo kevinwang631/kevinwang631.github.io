@@ -38,7 +38,7 @@ body:
       label: How to reproduce the bug
       description: Provide steps to reproduce the 🐛 bug.
       placeholder: |
-        Include steps to reproduce, the expected behaviour, and the actual behaviour.
+        Include steps to reproduce, the expected behavior, and the actual behavior.
 
         1. Go to '...'
         2. Click on '....'

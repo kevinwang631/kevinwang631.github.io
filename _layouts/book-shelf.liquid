@@ -72,9 +72,25 @@ layout: page
             <summary aria-label="Show title and author for {{ item.title }}">
               <figure class="cover">
                 {% if item.cover %}
+                  {% assign cover_path = item.cover | prepend: page.covers %}
+                  {% assign cover_ext = cover_path | split: '.' | last %}
+                  {% assign resizable = false %}
+                  {% if cover_ext == 'jpg' or cover_ext == 'jpeg' or cover_ext == 'png' %}
+                    {% assign resizable = true %}
+                  {% endif %}
+                  {% if site.imagemagick.enabled and resizable %}
+                    {% unless cover_path contains '://' %}
+                      {% comment %} Use the small copy that jekyll-imagemagick generates for each cover {% endcomment %}
+                      {% assign cover_suffix = cover_ext | prepend: '.' %}
+                      {% assign cover_path = cover_path | remove: cover_suffix | append: '-480.webp' %}
+                    {% endunless %}
+                  {% endif %}
                   <img
                     alt="{{ item.title }} cover"
-                    src="{{ item.cover | prepend: page.covers | relative_url }}"
+                    src="{{ cover_path | relative_url }}"
+                    {% if item.cover_position %}
+                      style="object-position: {{ item.cover_position }} center"
+                    {% endif %}
                   >
                 {% elsif item.olid %}
                   <img
