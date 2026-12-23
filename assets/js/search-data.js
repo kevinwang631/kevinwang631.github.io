@@ -35,16 +35,16 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/a_mathematicians_apology/";
-            },},{id: "books-issue-1-origins",
-          title: 'Issue 1 - Origins',
+            },},{id: "books-issue-01-origins",
+          title: 'Issue 01: Origins',
           description: "",
           section: "Books",handler: () => {
-              window.location.href = "/books/asimov_press_issue_1/";
-            },},{id: "books-issue-2-capsule-edition",
-          title: 'Issue 2 - Capsule Edition',
+              window.location.href = "/books/asimov_press_issue_01/";
+            },},{id: "books-issue-02-technology",
+          title: 'Issue 02: Technology',
           description: "",
           section: "Books",handler: () => {
-              window.location.href = "/books/asimov_press_issue_2/";
+              window.location.href = "/books/asimov_press_issue_02/";
             },},{id: "books-four-reincarnations-poems",
           title: 'Four Reincarnations: Poems',
           description: "",
@@ -60,6 +60,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/mathematica/";
+            },},{id: "books-six-math-essentials",
+          title: 'Six Math Essentials',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/six_math_essentials/";
             },},{id: "books-solving-mathematical-problems-a-personal-perspective",
           title: 'Solving Mathematical Problems: A Personal Perspective',
           description: "",
