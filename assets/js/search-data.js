@@ -70,6 +70,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/solving_mathematical_problems/";
+            },},{id: "books-the-art-of-doing-science-and-engineering-learning-to-learn",
+          title: 'The Art of Doing Science and Engineering: Learning to Learn',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the_art_of_doing_science_and_engineering/";
             },},{id: "books-the-drunkard-39-s-walk-how-randomness-rules-our-lives",
           title: 'The Drunkard&amp;#39;s Walk: How Randomness Rules Our Lives',
           description: "",
