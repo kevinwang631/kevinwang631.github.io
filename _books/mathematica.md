@@ -1,6 +1,7 @@
 ---
 layout: book-review
-title: "Mathematica: A Secret World of Intuition and Curiosity"
+title: "Mathematica"
+subtitle: "A Secret World of Intuition and Curiosity"
 author: David Bessis (trans. Kevin Frey)
 cover: assets/img/book_covers/mathematica.jpg
 olid: # use Open Library ID to fetch cover (if no `cover` is provided)

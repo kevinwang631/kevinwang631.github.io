@@ -1,6 +1,7 @@
 ---
 layout: book-review
-title: "Genentech: The Beginnings of Biotech"
+title: "Genentech"
+subtitle: "The Beginnings of Biotech"
 author: Sally Smith Hughes
 cover: assets/img/book_covers/genentech.jpg
 olid: # use Open Library ID to fetch cover (if no `cover` is provided)
