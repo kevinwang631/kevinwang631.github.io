@@ -54,6 +54,19 @@ layout: page
     color: var(--global-text-color-light);
     margin-top: 0.15rem;
   }
+
+  #bookshelf-toggle button {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--global-theme-color);
+    font: inherit;
+    cursor: pointer;
+  }
+
+  #bookshelf-toggle button:hover {
+    text-decoration: underline;
+  }
 </style>
 
 {% if page.collection and page.collection.size > 0 %}
@@ -118,3 +131,28 @@ layout: page
     </ul>
   {% endfor %}
 {% endif %}
+
+<script>
+  // Show or hide every title and author at once
+  document.addEventListener('DOMContentLoaded', () => {
+    const toggle = document.getElementById('bookshelf-toggle');
+    const books = [...document.querySelectorAll('.book-entry details')];
+    if (!toggle || books.length === 0) return;
+
+    const button = toggle.querySelector('button');
+    const allOpen = () => books.every((book) => book.open);
+    const updateLabel = () => {
+      button.textContent = allOpen() ? 'hide all' : 'show all';
+    };
+
+    button.addEventListener('click', () => {
+      const open = !allOpen();
+      books.forEach((book) => {
+        book.open = open;
+      });
+      updateLabel();
+    });
+    books.forEach((book) => book.addEventListener('toggle', updateLabel));
+    toggle.hidden = false;
+  });
+</script>

@@ -1,6 +1,7 @@
 ---
 layout: book-review
-title: "Four Reincarnations: Poems"
+title: "Four Reincarnations"
+subtitle: "Poems"
 author: Max Ritvo
 cover: assets/img/book_covers/four_reincarnations.jpg
 olid: # use Open Library ID to fetch cover (if no `cover` is provided)

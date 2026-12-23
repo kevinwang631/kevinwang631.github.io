@@ -1,6 +1,7 @@
 ---
 layout: book-review
-title: "Solving Mathematical Problems: A Personal Perspective"
+title: "Solving Mathematical Problems"
+subtitle: "A Personal Perspective"
 author: Terence Tao
 cover: assets/img/book_covers/solving_mathematical_problems.jpg
 olid: # use Open Library ID to fetch cover (if no `cover` is provided)

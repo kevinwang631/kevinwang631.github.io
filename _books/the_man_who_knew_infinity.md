@@ -1,6 +1,7 @@
 ---
 layout: book-review
-title: "The Man Who Knew Infinity: A Life of the Genius Ramanujan"
+title: "The Man Who Knew Infinity"
+subtitle: "A Life of the Genius Ramanujan"
 author: Robert Kanigel
 cover: assets/img/book_covers/the_man_who_knew_infinity.jpg
 olid: # use Open Library ID to fetch cover (if no `cover` is provided)
