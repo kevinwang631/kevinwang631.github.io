@@ -88,6 +88,9 @@ layout: page
                   <img
                     alt="{{ item.title }} cover"
                     src="{{ cover_path | relative_url }}"
+                    {% if item.cover_position %}
+                      style="object-position: {{ item.cover_position }} center"
+                    {% endif %}
                   >
                 {% elsif item.olid %}
                   <img
