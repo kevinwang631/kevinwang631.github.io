@@ -39,7 +39,11 @@
   {% endif %}
 </title>
 <meta name="author" content="{{ author_name }}">
-<meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+{% comment %} `meta_description` is only for search engines and link previews; `description` is also shown on the page {% endcomment %}
+{% assign meta_description = page.meta_description | default: page.description | default: site.description %}
+{% if meta_description %}
+  <meta name="description" content="{{ meta_description | strip_html | strip | escape_once }}">
+{% endif %}
 {% if page.keywords or site.keywords %}
   <meta name="keywords" content="{% if page.keywords %}{{ page.keywords }}{% else %}{{ site.keywords }}{% endif %}">
 {% endif %}
@@ -67,8 +71,15 @@
   {% endif %}
   {% if page.og_image or site.og_image %}
     <meta property="og:image" content="{% if page.og_image %}{{ page.og_image }}{% else %}{{ site.og_image }}{% endif %}">
+    {% unless page.og_image %}
+      <!-- Some apps skip the image the first time a page is shared unless its size is given -->
+      <meta property="og:image:width" content="1200">
+      <meta property="og:image:height" content="630">
+      <meta property="og:image:alt" content="{{ site.og_image_alt | escape_once }}">
+      <meta name="twitter:image:alt" content="{{ site.og_image_alt | escape_once }}">
+    {% endunless %}
   {% endif %}
-  <meta property="og:locale" content="{{ site.lang }}">
+  <meta property="og:locale" content="{% if site.lang == 'en' %}en_US{% else %}{{ site.lang }}{% endif %}">
 
   <!-- Twitter card -->
   <meta name="twitter:card" content="summary_large_image">

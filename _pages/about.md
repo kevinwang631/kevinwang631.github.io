@@ -2,6 +2,7 @@
 layout: about
 title: About
 permalink: /
+meta_description: Kevin Wang is an aspiring physician-scientist in the Iketani Lab at Columbia University Irving Medical Center.
 subtitle: <a href='https://www.iketanilab.com/'>Iketani Lab</a>
 
 profile:
@@ -29,7 +30,7 @@ latest_posts:
 
 Welcome to my personal website!
 
-I am currently working at the [Aaron Diamond AIDS Research Center](https://www.adarc.cuimc.columbia.edu/) at the Columbia University Irving Medical Center, where I am part of the [Iketani Lab](https://www.iketanilab.com/). For my recent work, please see [publications](/publications).
+I am currently working at the [Aaron Diamond AIDS Research Center](https://www.adarc.cuimc.columbia.edu/) at Columbia University Irving Medical Center, where I am part of the [Iketani Lab](https://www.iketanilab.com/). For my recent work, please see [publications](/publications).
 
 I am an aspiring physician-scientist. I am particularly interested in high-throughput, data-driven approaches to understanding disease biology. I believe that advances in sequencing and functional genomics present exciting opportunities to build large, high-quality biological datasets that can inform personalized and diagnostic medicine.
 
