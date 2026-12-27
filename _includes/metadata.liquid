@@ -73,8 +73,8 @@
     <meta property="og:image" content="{% if page.og_image %}{{ page.og_image }}{% else %}{{ site.og_image }}{% endif %}">
     {% unless page.og_image %}
       <!-- Some apps skip the image the first time a page is shared unless its size is given -->
-      <meta property="og:image:width" content="1200">
-      <meta property="og:image:height" content="630">
+      <meta property="og:image:width" content="2400">
+      <meta property="og:image:height" content="1260">
       <meta property="og:image:alt" content="{{ site.og_image_alt | escape_once }}">
       <meta name="twitter:image:alt" content="{{ site.og_image_alt | escape_once }}">
     {% endunless %}
