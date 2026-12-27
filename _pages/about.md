@@ -2,6 +2,7 @@
 layout: about
 title: About
 permalink: /
+meta_description: Kevin Wang is an aspiring physician-scientist in the Iketani Lab at Columbia University Irving Medical Center.
 subtitle: <a href='https://www.iketanilab.com/'>Iketani Lab</a>
 
 profile:

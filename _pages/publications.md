@@ -3,6 +3,7 @@ layout: page
 permalink: /publications/
 title: Publications
 description: "<sup>*</sup>Co-first authors. <sup>†</sup>Co-corresponding authors."
+meta_description: Publications by Kevin Wang.
 nav: true
 nav_order: 2
 ---
