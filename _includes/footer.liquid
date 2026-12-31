@@ -1,5 +1,5 @@
 {% capture footer_contents %}
-  &copy; Copyright {{ site.time | date: '%Y' }}
+  &copy; Copyright <span id="copyright-year">{{ site.time | date: '%Y' }}</span>
   {{ site.first_name }}
   {{ site.middle_name }}
   {{ site.last_name }}. {{ site.footer_text }}
@@ -28,3 +28,8 @@
     </div>
   </footer>
 {% endif %}
+
+<!-- Keep the copyright year current even if the site hasn't been rebuilt since New Year -->
+<script>
+  document.getElementById('copyright-year').textContent = new Date().getFullYear();
+</script>
